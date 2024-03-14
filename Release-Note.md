@@ -1,3 +1,11 @@
+### v0.1.6 변경사항 (2024-03-15)
+1. 이미지 용량 최적화 (png > webp)
+2. API 통신 에러 및 토큰 검증 로직 적용
+3. RootPage fallback으로 loading 컴포넌트 적용
+4. dialog 컴포넌트에서 put, post 요청 시도 시 클라이언트단에서 빈 값 검증 후 피드백 적용
+5. 테스트 코드 작성 후 검증
+6. 모바일 환경에서 tab navigation 디자인 개선 및 animation 적용
+
 ### v0.1.5 변경사항 (2024-02-22)
 1. dropdown, dialog 컴포넌트 모바일 환경 레이아웃 개선
 
